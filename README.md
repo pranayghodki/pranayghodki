@@ -1,5 +1,5 @@
 # 💫 About Me:
-im pursuing final year b.tech etc <br>looking for devops engineerig 
+im pursuing final year b.tech etc <br>looking for devops engineer internship 
 
 
 ## 🌐 Socials:
